@@ -25,6 +25,7 @@ public static void main(String[] args) {
 	System.out.println("Size of char is :" +Character.BYTES+ "Bytes");
 	System.out.println("Size of byte is :" +Byte.BYTES+ "Bytes");
 	
+	
 }
 
 }
